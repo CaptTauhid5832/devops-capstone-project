@@ -1,10 +1,11 @@
-# DevOps Capstone Template
+# devops-capstone-project
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
 
-This repository contains the starter code for the project in [**IBM-CD0285EN-SkillsNetwork DevOps Capstone Project**](https://www.coursera.org/learn/devops-capstone-project?specialization=devops-and-software-engineering) which is part of the [**IBM DevOps and Software Engineering Professional Certificate**](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
+## Project Description
 
+This is my capstone project for the IBM DevOps and Software Engineering Professional Certificate. It is a Customer Accounts RESTful microservice built with Python Flask that lets other services create, read, update, delete, and list customer accounts. The project is planned with Agile and Scrum on a GitHub Kanban board, developed with test-driven development (TDD) at 95% or higher code coverage, checked with a GitHub Actions CI workflow, containerized with Docker, and deployed to Kubernetes/OpenShift through a Tekton CD pipeline.
 ## Usage
 
 You should use this template to start your DevOps Capstone project. It contains all of the code that you will need to get started.
@@ -124,8 +125,7 @@ You can now perform Tekton development locally, just like in the Cloud IDE lab e
 
 ## Author
 
-[John Rofrano](https://www.coursera.org/instructor/johnrofrano), Senior Technical Staff Member, DevOps Champion, @ IBM Research, and Instructor @ Coursera
-
+Capt. L K Tauhidur rahman (Retd)   https://github.com/CaptTauhid5832
 ## License
 
 Licensed under the Apache License. See [LICENSE](LICENSE)
