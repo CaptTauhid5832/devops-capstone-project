@@ -4,9 +4,7 @@ about: User story template for the DevOps Capstone Project
 title: ''
 labels: ''
 assignees: ''
-
 ---
-
 **As a** [role]  
 **I need** [function]  
 **So that** [benefit]  
